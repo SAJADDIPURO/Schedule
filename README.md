@@ -1,16 +1,25 @@
-# schedule_app
+# Schedule: AI-Assisted Planner
 
-A new Flutter project.
+A Flutter app for managing schedules and tasks. When you create an event, an LLM (Cohere) suggests a list of activities to prepare for it.
+
+## Features
+
+- **Authentication** with Firebase Auth (register / login / profile)
+- **Schedules & agenda:** add, view, and organize events by date
+- **Task list** per schedule
+- **AI activity suggestions** generated from the event title and date via the Cohere Chat API
+- Real-time sync with **Cloud Firestore**
+- State management with **Provider**
+
+## Tech Stack
+
+Flutter · Dart · Firebase (Auth, Cloud Firestore) · Provider · Cohere API
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run --dart-define=COHERE_API_KEY=your_cohere_api_key
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Use your own Firebase project (`flutterfire configure`) and a Cohere API key from https://dashboard.cohere.com/api-keys. The key is passed at build time and is not stored in the source code.

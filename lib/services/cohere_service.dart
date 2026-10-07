@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
 class CohereService {
-  static const String _apiKey = '1WSMw9WufHsMTWTBDJvAjYSZIwIjX3sw0GuFVQBq';
+  static const String _apiKey = String.fromEnvironment('COHERE_API_KEY');
   static const String _baseUrl =
       'https://api.cohere.com/v2/chat';
 
